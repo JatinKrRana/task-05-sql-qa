@@ -83,6 +83,7 @@ This will create `hospital.db` with mock hospital data.
 ```bash
 python sql_qa_safe.py "List ICU patients with SpO2 < 90"
 ```
+<img width="1660" height="465" alt="Screenshot 2025-09-17 204937" src="https://github.com/user-attachments/assets/378dd8e2-4973-4936-9464-30c0dce47e10" />
 
 ---
 
@@ -104,6 +105,8 @@ curl -X POST "http://127.0.0.1:8000/query" ^
      -H "Content-Type: application/json" ^
      -d "{\"question\": \"List ICU patients with SpO2 < 90\"}"
 ```
+<img width="2098" height="1294" alt="Screenshot 2025-09-17 205405" src="https://github.com/user-attachments/assets/59973b73-0b71-4298-ba77-9f90f40dbbb5" />
+<img width="1915" height="835" alt="Screenshot 2025-09-17 205438" src="https://github.com/user-attachments/assets/de72f4d8-82a2-4b76-ba2f-21c6925ff76a" />
 
 ---
 
@@ -123,6 +126,8 @@ Then open [http://127.0.0.1:7860](http://127.0.0.1:7860) in your browser.
 * `How many cardiology visits were recorded in the last 30 days?`
 * `List patients with glucose above 200`
 
+<img width="2048" height="1039" alt="Screenshot 2025-09-17 205213" src="https://github.com/user-attachments/assets/1fbaa02f-632e-4ca1-89e6-b3c2e61979a8" />
+
 ---
 
 ## 🛡 Safety Features
@@ -133,6 +138,4 @@ Then open [http://127.0.0.1:7860](http://127.0.0.1:7860) in your browser.
 * Falls back gracefully if Gemini API not available
 
 ---
-
-## 📸 Screenshots
 
